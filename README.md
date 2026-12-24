@@ -1,20 +1,27 @@
-# BitPump Liquidity Inspector V1
+# BiTPUMp Liquidity Inspector
 
-Read-only blockchain liquidity analysis for Base Mainnet.
+Version: 0.1.0-alpha
+
+Part of the CUNtCOiiN Ecosystem.
 
 ## Features
-- CUNtCOiiN liquidity pool discovery
-- Uniswap V3 NFT position inspection
-- ETH and USDC liquidity analysis
-- Five-point liquidity screening
-- Read-only simulations
-- JSON reporting
+- Base Mainnet inspection
+- Automatic Uniswap V3 NFT discovery
+- Read-only withdrawal simulations
+- CUNtCOiiN pool discovery
+- Uniswap V4 NFT counting
+- Local JSON reports
+
+## Usage
+Set INSPECTOR_WALLET to your public wallet address.
+Run: python inspector.py
 
 ## Security
-No private keys.
-No transaction signing.
-No transaction broadcasting.
-No token approvals.
-No gas fees for inspection.
+- No private keys required
+- No transaction signing
+- No transaction broadcasting
+- No blockchain inspection fees
 
-Liquidity estimates do not guarantee executable proceeds.
+## Limitations
+Pool balances do not guarantee sellable liquidity.
+V4 withdrawal automation and automated tests are pending.
